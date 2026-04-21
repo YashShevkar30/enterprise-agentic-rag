@@ -1,0 +1,17 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+.yarn/
+*.log
+
+# Python
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+.pytest_cache/
+
+# OS
+.DS_Store
